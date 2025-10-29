@@ -66,9 +66,15 @@ header {
   gap: 1.5rem;
 }
 
-.nav-list-element {
+.nav-list-element a{
   font-weight: 500;
   font-size: 0.95rem;
+  cursor: pointer;
+  transition: color .2s linear;
+}
+
+.nav-list-element a:hover{
+  color: var(--blue-orange);
 }
 
 .button {
@@ -79,7 +85,14 @@ header {
   padding-block: 0.5rem;
   border-radius: 10px;
   border: none;
+  transition: color .2s linear;
+  cursor: pointer;
 }
+
+.button:hover {
+  background-color: var(--blue-orange-vif);
+}
+
 
 .button.bg-white {
   background-color: white;
