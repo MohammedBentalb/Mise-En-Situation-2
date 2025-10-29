@@ -1,0 +1,334 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  --blue-fonce: #1e2a78;
+  --blue-nuit: #0a1f44;
+  --blue-gris-clair: #6b7c93;
+  --blue-orange-vif: #ff5a1f;
+  --blue-orange: #ff6b35;
+  --blue-tres-clair: #f5f7fb;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--blue-tres-clair);
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.max-container {
+  max-width: 1440px;
+  margin: auto;
+  width: 100%;
+}
+
+header {
+  padding-inline: 4rem;
+  padding-block: 2rem;
+}
+
+.nav {
+  display: flex;
+  width: 100%;
+  align-content: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-list-element {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.button {
+  background-color: var(--blue-orange);
+  color: white;
+  font: 500;
+  padding-inline: 1rem;
+  padding-block: 0.5rem;
+  border-radius: 10px;
+  border: none;
+}
+
+.button.bg-white {
+  background-color: white;
+  color: var(--blue-fonce);
+  font-weight: 500;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  gap: 0.5rem;
+}
+
+.burger div {
+  width: 100%;
+  height: 2px;
+  background: #000;
+}
+
+@media screen and (max-width: 52rem) {
+  header {
+    padding-inline: 2rem !important;
+  }
+  .nav-list {
+    gap: 1rem;
+  }
+
+  .nav-container {
+    gap: 1rem;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+  .nav-list-element {
+    font-size: 0.75rem;
+  }
+  .button {
+    font-size: 0.75rem;
+  }
+}
+
+@media screen and (max-width: 40rem) {
+  .nav-container {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 70vh;
+}
+
+.left,
+.right {
+  width: 50%;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 2rem;
+  padding-block: 1.5rem;
+}
+
+.right div {
+  width: 80%;
+  height: 400px;
+  position: relative;
+}
+
+.right div img:first-child {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.right div img:last-child {
+  width: 200px;
+  border-radius: 20px;
+  position: absolute;
+  left: -50px;
+  top: 80px;
+  border: 2px solid var(--blue-tres-clair);
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-inline: 2rem;
+  padding-block: 1.5rem;
+}
+
+.button-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.button-alike {
+  background-color: white;
+  border: 1px solid black;
+  padding-inline: 0.2rem;
+  padding-block: 0.2rem;
+  font-size: 0.5rem;
+  font-weight: bold;
+  color: var(--blue-nuit);
+  width: fit-content;
+  border-radius: 10px;
+}
+
+.heading-title {
+  color: var(--blue-nuit);
+  font-size: 2.2rem;
+}
+
+.heading-p {
+  color: var(--blue-gris-clair);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.left ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.left ul li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: var(--blue-fonce);
+  font-weight: 500;
+}
+.left ul li img {
+  width: 15px;
+  height: 16px;
+}
+
+@media screen and (max-width: 50rem) {
+  .main {
+    flex-direction: column;
+  }
+
+  .right,
+  .left {
+    width: 100%;
+  }
+  .left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .heading-title {
+    font-size: 1.5rem;
+  }
+
+  .right div {
+    width: 100%;
+  }
+
+  .right div img:last-child {
+    left: -20px;
+  }
+
+  .button-container {
+    flex-direction: column;
+  }
+
+  .button-container {
+    width: 80%;
+  }
+  .button-container button {
+    width: 100% !important;
+  }
+}
+
+.sponsors {
+  padding-inline: 2rem;
+  padding-block: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.sponsors-title {
+  font-size: 0.5rem;
+  color: var(--blue-gris-clair);
+  text-align: center;
+}
+
+.sponsor-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  width: fit-content;
+  mask-image: linear-gradient(to right, transparent 1%, white, transparent 99%);
+}
+
+.sponsor-list li img {
+  width: 70px;
+}
+
+@media screen and (max-width: 60rem) {
+  .br {
+    display: none;
+  }
+  .sponsor-list {
+    mask-image: none;
+  }
+}
+
+@media screen and (max-width: 40rem) {
+  .sponsor-list li img {
+    width: 50px;
+  }
+}
+
+/* 
+
+| Élément                           | Couleur         | Code      |
+| --------------------------------- | --------------- | --------- |
+| Couleur principale (texte & logo) | Bleu foncé      | #1E2A78 |
+| Texte secondaire                  | Bleu gris clair | #6B7C93 |
+| Bouton CTA ("Try for free")       | Orange vif      | #FF5A1F |
+| Fond général                      | Bleu très clair | #F5F7FB |
+| Icônes de check                   | Orange          | #FF6B35 |
+| Fond du footer                    | Bleu nuit       | #0A1F44 |
+| Critère            | Détail                                             | Points |
+| ------------------ | -------------------------------------------------- | ------ |
+| Structure HTML     | Utilisation correcte des balises sémantiques       | 3      |
+| Layout (Flex/Grid) | Organisation propre et adaptable                   | 4      |
+| Positionnement     | Fidélité au design (éléments bien placés)          | 4      |
+| Qualité du code    | Indentation, nommage clair, commentaires           | 4      |
+| Responsive design  | Adaptation parfaite sur mobile/tablette            | 4      |
+| UI / UX            | Respect du design, lisibilité, hiérarchie visuelle | 3     |
+
+
+*/
